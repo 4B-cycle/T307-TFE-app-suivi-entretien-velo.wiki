@@ -11,6 +11,11 @@ Le projet consiste à développer une application web de suivi d'usure des compo
 * **Le Cycliste :** Utilisateur principal du système, il configure ses vélos, synchronise ses activités, et consulte l'état d'usure de son matériel.
 * **Le Mécanicien (ou l'Entraîneur) :** Utilisateur secondaire. Il possède son propre compte sécurisé et dispose d'un tableau de bord multi-cyclistes. Les cyclistes doivent lui accorder un droit d'accès (système d'invitation) pour qu'il puisse consulter leur matériel, valider les gros entretiens et anticiper les commandes de pièces.
 
+<figure>
+<img width="800" height="500" alt="schéma use case" src="https://github.com/user-attachments/assets/10802b4e-dd02-4b42-b3f5-1129ea68333c" />
+  <figcaption align="center"><em>Diagramme des cas d'utilisation</em></figcaption>
+</figure>
+
 
 ## Fonctionnalités attendues
 
@@ -23,7 +28,7 @@ Le projet consiste à développer une application web de suivi d'usure des compo
 **2. Importation et synchronisation Strava**
 * Priorité : Indispensable (MVP) | Complexité : Élevée
 * Importation automatique du matériel existant et des nouvelles activités réalisées via l'API Strava.
-* *Critère d’acceptation :* À la fin d'une sortie synchronisée sur Strava, les kilomètres s'ajoutent automatiquement aux composants spécifique du vélo utilisé.
+* *Critère d’acceptation :* À la fin d'une sortie synchronisée sur Strava, les kilomètres s'ajoutent automatiquement aux composants spécifiques du vélo utilisé.
 
 **3. Écosystème Garmin Connect IQ**
 * Priorité : Secondaire (V2) | Complexité : Élevée
@@ -36,7 +41,7 @@ Pour garantir la sécurité et la cohérence du suivi, les données seront struc
 
 <figure>
 <img alt="Schéma db" src="https://github.com/user-attachments/assets/87159322-9669-4b7e-8f5f-4914280f6fbc" />
-  <figcaption align="center"><em>Schéma de la base de donnée</em></figcaption>
+  <figcaption align="center"><em>Schéma de la base de données</em></figcaption>
 </figure>
 
 
@@ -70,8 +75,3 @@ Le MVP de l'application intégrera :
 * Une interface web sécurisée.
 * La liaison avec un compte Strava pour récupérer automatiquement les kilomètres des nouvelles activités et les équipements déjà créés via Strava.
 * *Critère d’acceptation :* Le MVP sera validé si un utilisateur lie son compte, réalise une sortie sur Strava, et voit la jauge d'usure de sa chaîne augmenter automatiquement dans l'application.
-
-
-<img width="800" height="500" alt="schéma use case" src="https://github.com/user-attachments/assets/10802b4e-dd02-4b42-b3f5-1129ea68333c" />
-
-
